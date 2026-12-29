@@ -1,0 +1,8 @@
+f/
+out/
+node_modules/
+.env*
+*.zip
+# Answer keys stay out of this public repository
+*Level-Test-30Q*
+Level-Test-Google-Form*

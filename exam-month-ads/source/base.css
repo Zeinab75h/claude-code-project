@@ -1,0 +1,10 @@
+@font-face{font-family:C;font-weight:400;src:url(fonts/cairo1.ttf)}@font-face{font-family:C;font-weight:600;src:url(fonts/cairo2.ttf)}@font-face{font-family:C;font-weight:700;src:url(fonts/cairo3.ttf)}@font-face{font-family:C;font-weight:900;src:url(fonts/cairo4.ttf)}
+*{box-sizing:border-box;margin:0}body{font-family:C,"Noto Color Emoji";color:#0C2C54;direction:rtl;background:#0C2C54}
+.s{width:1080px;height:1920px;position:relative;overflow:hidden;background:#FEF9F3}.navy{background:#0C2C54;color:#FEF9F3}
+.s>*{position:absolute}.c{left:80px;right:80px;text-align:center}
+.lg{width:210px;left:435px;top:255px}
+h1{font-weight:900;font-size:128px;line-height:1.25}h2{font-weight:700;font-size:60px;line-height:1.45}
+.y{color:#F8C028}.pill{background:#F8C028;color:#0C2C54;border-radius:60px;padding:14px 48px;font-weight:900;display:inline-block}
+.en{direction:ltr;unicode-bidi:isolate}
+.ph{width:520px;left:280px}
+.card{background:#fff;border-radius:44px;box-shadow:0 10px 40px #0c2c5418}
